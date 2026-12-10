@@ -1,14 +1,4 @@
 ---
-title: "acronyms_lm"
-output: html_document
-date: "2026-12-10"
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
----
 title: "Demonstration of references in R Markdown"
 author: "Simon White"
 date: "Version 2026"
